@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Ben's class audio</title>
+  <link>https://www.dropbox.com</link>
+  <description>Private audio versions of class readings and notes.</description>
+  <language>en-us</language>
+  <itunes:author>Ben Vagle</itunes:author>
+  <itunes:block>Yes</itunes:block>
+  <lastBuildDate>Mon, 28 Sep 2026 03:56:09 +0000</lastBuildDate>
+  <item>
+    <title>ECON 202 Week 1 — Choice theory, the gist (26 min)</title>
+    <enclosure url="https://benvagle.github.io/bv-audio-dd2qrln0/econ202-week1-choice-theory-gist.mp3" length="25322156" type="audio/mpeg"/>
+    <guid isPermaLink="false">econ202-week1-choice-theory-gist.mp3</guid>
+    <pubDate>Mon, 28 Sep 2026 03:56:09 +0000</pubDate>
+  </item>
+</channel>
+</rss>
